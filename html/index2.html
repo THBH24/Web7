@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T-Speed Company</title>
+
+    <link rel="stylesheet" href="/css/bootstrap.css">
+  
+   <script src = "/js/jquery-3.7.1.js"></script>
+   <script src="/js/bootstrap.min.js"></script>
+
+  <style>
+    body {
+      background-color: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .banner img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .section-title {
+      background-color: #c0c0c0;
+      color: blue;
+      font-weight: bold;
+      text-align: center;
+      padding: 6px;
+      border: 1px solid #999;
+    }
+
+    .table-bordered td, .table-bordered th {
+      border: 1px solid #999 !important;
+    }
+    
+    .form-section {
+      background-color: #e0e0e0;
+      padding: 10px;
+    }
+
+    .form-label {
+      font-weight: bold;
+    }
+
+    .btn-custom {
+      background-color: #ddd;
+      border: 1px solid gray;
+      padding: 3px 10px;
+      margin-right: 5px;
+    }
+
+    .quote {
+      background-color: white;
+      border: 1px solid #999;
+      padding: 8px;
+    }
+
+    .quote ul {
+      list-style-type: none;
+      padding-left: 0;
+      color: blue;
+    }
+
+    .quote img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .price {
+      color: green;
+      font-weight: bold;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container my-3 bg-white border">
+    <!-- Banner -->
+    <div class="banner">
+      <img src="/image/Bai2/banner_car.jpg" alt="T-Speed Company">
+    </div>
+
+    <!-- Nội dung chính -->
+    <div class="row">
+      <!-- Cột trái -->
+      <div class="col-md-3">
+        <div class="section-title">Bảng tin thị trường</div>
+        <table class="table table-bordered text-center mb-0">
+          <tr class="table-secondary">
+            <th colspan="2">Vàng</th>
+          </tr>
+          <tr>
+            <td>Mua vào</td>
+            <td>Bán ra</td>
+          </tr>
+          <tr class="table-secondary">
+            <th colspan="2">USD</th>
+          </tr>
+          <tr>
+            <td>Mua vào</td>
+            <td>Bán ra</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- Cột giữa -->
+      <div class="col-md-5">
+        <div class="section-title">Cập nhật giá cả thị trường</div>
+        <div class="form-section">
+          <div class="mb-2">
+            <label class="form-label">Mua vào</label>
+            <input type="text" class="form-control form-control-sm">
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Bán ra</label>
+            <input type="text" class="form-control form-control-sm">
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Loại xe</label>
+            <select class="form-select form-select-sm">
+              <option>Toyota</option>
+              <option>Honda</option>
+              <option>Mazda</option>
+              <option>BMW</option>
+            </select>
+          </div>
+          <div class="mb-2">
+            <label class="form-label me-2">Đơn vị:</label>
+            <input type="radio" name="donvi" class="form-check-input me-1">Vàng
+            <input type="radio" name="donvi" class="form-check-input ms-3 me-1">USD
+          </div>
+          <div class="text-center">
+            <button class="btn btn-custom">Update</button>
+            <button class="btn btn-custom">State</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cột phải -->
+      <div class="col-md-4">
+        <div class="section-title">Bảng báo giá</div>
+        <div class="quote">
+          <ul>
+            <li>- với kiểu dáng thể thao, sang trọng</li>
+            <li>- nổi bật, ít tốn nhiên liệu</li>
+            <li>- kiểu dáng thể thao</li>
+          </ul>
+          <img src="/image/Bai2/car1.jpg" alt="Car">
+          <div class="price">Giá: 35000 USD</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+</html>

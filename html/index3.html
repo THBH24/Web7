@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Register Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e8ffe8;
+    }
+    .container {
+      width: 600px;
+      margin: 20px auto;
+      background-color: #f2fff2;
+      border: 2px solid #9c9;
+      padding: 15px;
+    }
+    h2 {
+      text-align: center;
+      color: blue;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    td {
+      border: 1px solid #9c9;
+      padding: 6px;
+    }
+    input, select {
+      width: 95%;
+      padding: 4px;
+    }
+    .btn {
+      width: 100px;
+      margin: 5px;
+      padding: 5px;
+      background-color: #d0ffd0;
+      border: 1px solid #090;
+    }
+  </style>
+
+  <script>
+    function kiemtra() {
+      var hoTen = document.getElementById("hoten");
+      var tenDN = document.getElementById("tendn");
+      var matkhau = document.getElementById("matkhau");
+      var xnmatkhau = document.getElementById("xnmatkhau");
+      var dienthoai = document.getElementById("dienthoai");
+      var email = document.getElementById("email");
+
+      // Regex kiểm tra
+      var reEmail = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
+      var rePhone = /^[0-9]+$/;
+
+      // Kiểm tra bắt buộc
+      if (hoTen.value.trim() === "") {
+        alert("Họ và tên là bắt buộc!");
+        hoTen.focus();
+        return false;
+      }
+      if (tenDN.value.trim() === "") {
+        alert("Tên đăng nhập là bắt buộc!");
+        tenDN.focus();
+        return false;
+      }
+      if (tenDN.value.length < 6) {
+        alert("Tên đăng nhập phải có ít nhất 6 ký tự!");
+        tenDN.focus();
+        return false;
+      }
+      if (matkhau.value === "") {
+        alert("Mật khẩu là bắt buộc!");
+        matkhau.focus();
+        return false;
+      }
+      if (xnmatkhau.value !== matkhau.value) {
+        alert("Xác nhận mật khẩu không trùng khớp!");
+        xnmatkhau.focus();
+        return false;
+      }
+      if (dienthoai.value.trim() !== "" && !rePhone.test(dienthoai.value)) {
+        alert("Số điện thoại chỉ được chứa số!");
+        dienthoai.focus();
+        return false;
+      }
+      if (email.value.trim() !== "" && !reEmail.test(email.value)) {
+        alert("Email không hợp lệ!");
+        email.focus();
+        return false;
+      }
+
+      // Nếu hợp lệ
+      alert("Đăng ký thành công!");
+      window.location.href = "thongtin.htm";
+      return true;
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <h2>Register Form</h2>
+    <form onsubmit="return kiemtra();">
+      <table>
+        <tr>
+          <td>Họ và tên (*) :</td>
+          <td><input type="text" id="hoten"></td>
+        </tr>
+        <tr>
+          <td>Tên Đăng nhập (*) :</td>
+          <td><input type="text" id="tendn"></td>
+        </tr>
+        <tr>
+          <td>Mật khẩu (*) :</td>
+          <td><input type="password" id="matkhau"></td>
+        </tr>
+        <tr>
+          <td>Xác nhận mật khẩu (*) :</td>
+          <td><input type="password" id="xnmatkhau"></td>
+        </tr>
+        <tr>
+          <td>Ngày sinh:</td>
+          <td>
+            Ngày: <input type="number" value="1" style="width: 50px;">
+            Tháng: <input type="number" value="1" style="width: 50px;">
+            Năm: <input type="number" value="1940" style="width: 70px;">
+          </td>
+        </tr>
+        <tr>
+          <td>Điện thoại:</td>
+          <td><input type="text" id="dienthoai"></td>
+        </tr>
+        <tr>
+          <td>Địa chỉ:</td>
+          <td><input type="text" id="diachi"></td>
+        </tr>
+        <tr>
+          <td>Email khác:</td>
+          <td><input type="text" id="email"></td>
+        </tr>
+        <tr>
+          <td>Sở thích:</td>
+          <td>
+            <select>
+              <option>Ca Nhạc</option>
+              <option>Thể Thao</option>
+              <option>Du Lịch</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="text-align:center;">
+            <input type="submit" value="Đăng Ký" class="btn">
+            <input type="reset" value="Hủy" class="btn">
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+</body>
+</html>

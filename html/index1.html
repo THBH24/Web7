@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animal Gallery - Bootstrap</title>
+
+  
+  <link rel="stylesheet" href="/css/bootstrap.css">
+  
+   <script src = "/js/jquery-3.7.1.js"></script>
+   <script src="/js/bootstrap.min.js"></script>
+  
+  <style>
+    body { background: #fff; }
+    .gallery-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin: 24px 0;
+      text-align: left;
+    }
+    .card-img-top {
+      object-fit: cover;
+      height: 220px;
+    }
+    .caption {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      text-align: center;
+      padding: 10px 0;
+    }
+    .gallery-card {
+      border: 1px solid #eee;
+      transition: transform 0.2s;
+    }
+    .gallery-card:hover {
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container py-4">
+  <h1 class="gallery-title">Animal Gallery</h1>
+
+  <div class="row">
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card gallery-card">
+        <img src="/image/Bai1/Lion.png" class="card-img-top" alt="Lion">
+        <div class="caption">Lion</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card gallery-card">
+        <img src="/image/Bai1/Cat.png" class="card-img-top" alt="Cat">
+        <div class="caption">Cat</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card gallery-card">
+        <img src="/image/Bai1/Bird.png" class="card-img-top" alt="Bird">
+        <div class="caption">Bird</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card gallery-card">
+        <img src="/image/Bai1/Rhino.png" class="card-img-top" alt="Rhino">
+        <div class="caption">Rhino</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card gallery-card">
+        <img src="/image/Bai1/Panda.png" class="card-img-top" alt="Panda">
+        <div class="caption">Panda</div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card gallery-card">
+        <img src="/image/Bai1/Goat.png" class="card-img-top" alt="Goat">
+        <div class="caption">Goat</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+</body>
+</html>
